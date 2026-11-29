@@ -18,13 +18,13 @@ Most of my professional projects are maintained in private repositories due to c
 
 ### 🚀 What I Work On
 
-- ⚙️ **Backend Engineering** — REST APIs, GraphQL, microservices, and asynchronous processing.
-- 🤖 **AI & LLM Applications** — RAG workflows, prompt engineering, response validation, and automated evaluation.
-- 🧪 **Software Testing & Debugging** — Unit and integration tests, regression testing, reproducible environments, and root-cause analysis.
-- 🏗️ **System Design & Refactoring** — Distributed systems, API contracts, maintainable architecture, and codebase improvements.
-- ☁️ **Cloud & DevOps** — AWS, Azure, Docker, serverless services, CI/CD, and observability.
-- ⚛️ **Full-Stack Development** — React, Next.js, Vue, and database-driven web applications.
-- 📈 **Performance Optimization** — SQL tuning, efficient application logic, and backend performance improvements.
+- ⚙️ **Backend Engineering** - REST APIs, GraphQL, microservices, and asynchronous processing.
+- 🤖 **AI & LLM Applications** - RAG workflows, prompt engineering, response validation, and automated evaluation.
+- 🧪 **Software Testing & Debugging** - Unit and integration tests, regression testing, reproducible environments, and root-cause analysis.
+- 🏗️ **System Design & Refactoring** - Distributed systems, API contracts, maintainable architecture, and codebase improvements.
+- ☁️ **Cloud & DevOps** - AWS, Azure, Docker, serverless services, CI/CD, and observability.
+- ⚛️ **Full-Stack Development** - React, Next.js, Vue, and database-driven web applications.
+- 📈 **Performance Optimization** - SQL tuning, efficient application logic, and backend performance improvements.
 
 ### 🎯 How I Approach Engineering
 
